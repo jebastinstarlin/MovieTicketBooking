@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #FAF3E8;
+  color: #241207;
+  font-family: "Inter", sans-serif;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.movie-poster {
+  aspect-ratio: 2 / 3;
+  background: linear-gradient(145deg, #3B2110, #8A5A2B);
+}
+
+.hero-overlay {
+  background: linear-gradient(
+    90deg,
+    rgba(36,18,7,.95) 0%,
+    rgba(36,18,7,.70) 30%,
+    rgba(36,18,7,.08) 60%,
+    transparent 75%
+  );
+}
+
+@media (max-width: 640px) {
+  .hero-overlay {
+    background: linear-gradient(90deg, rgba(36,18,7,.94), rgba(36,18,7,.65));
+  }
+}
